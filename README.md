@@ -4,7 +4,7 @@ I'm Vaibhav, a full stack developer based in India.
 
 I build web applications that solve real-world problems and focus on writing clean, scalable code.
 
-Most of my work revolves around React, Node.js, and MongoDB, and I enjoy combining backend systems with intuitive frontend experiences. 
+Most of my work revolves around React, Go, Node.js, PostgreSQL, and I enjoy combining backend systems with intuitive frontend experiences. 
 
 I like turning ideas into working products — from real-time chat apps to stock prediction platforms.
 
